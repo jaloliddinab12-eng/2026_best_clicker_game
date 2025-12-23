@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clicker O'yin - 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        button {
+            font-size: 24px;
+            padding: 20px 40px;
+            cursor: pointer;
+        }
+        #score {
+            font-size: 36px;
+            margin-top: 20px;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Clicker O'yin</h1>
+    <button id="clicker-btn">Bosing!</button>
+    <div id="score">Ball: 0</div>
+
+    <script>
+        let score = 0;
+        const btn = document.getElementById('clicker-btn');
+        const scoreDisplay = document.getElementById('score');
+
+        btn.addEventListener('click', () => {
+            score++;
+            scoreDisplay.textContent = 'Ball: ' + score;
+        });
+    </script>
+
+</body>
+</html>  
